@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faunax · Volvemos pronto</title>
+<meta name="description" content="Faunax, tu tienda para mascotas en Chile, está en pausa. Volvemos pronto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='46' fill='%232D7A4F'/%3E%3Cg fill='%237DE6A4'%3E%3Cellipse cx='100' cy='122' rx='33' ry='27'/%3E%3Cellipse cx='48' cy='88' rx='17' ry='14'/%3E%3Cellipse cx='77' cy='68' rx='17' ry='14'/%3E%3Cellipse cx='114' cy='68' rx='17' ry='14'/%3E%3Cellipse cx='148' cy='88' rx='17' ry='14'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--verde:#2D7A4F;--menta:#7DE6A4;--naranja:#F07A3A;--tinta:#1E2D24;--gris:#6B7A6F;--fondo:#F7FBF8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:'Nunito',system-ui,Arial,sans-serif;color:var(--tinta);background:var(--fondo);
+    display:flex;align-items:center;justify-content:center;padding:24px;overflow-x:hidden;position:relative}
+  .patas{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .patas svg{position:absolute;fill:var(--verde);opacity:.07}
+  main{position:relative;z-index:1;width:100%;max-width:560px;text-align:center;background:#fff;
+    border-radius:28px;padding:48px 32px 36px;box-shadow:0 20px 60px rgba(45,122,79,.12);border:1px solid #E3F0E7}
+  .marca{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:28px}
+  .marca svg{width:68px;height:68px;flex:none}
+  .nombre{text-align:left;font-weight:900;font-size:44px;letter-spacing:-.5px;line-height:1}
+  .nombre span{color:var(--naranja)}
+  .lema{font-size:11px;font-weight:700;letter-spacing:2.5px;color:var(--gris);text-transform:uppercase;margin-top:6px;text-align:left}
+  .chip{display:inline-block;background:#FFF0E6;color:var(--naranja);font-weight:800;font-size:13px;
+    letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(30px,6vw,40px);font-weight:900;line-height:1.1;margin-bottom:14px}
+  p.sub{font-size:18px;line-height:1.55;color:#3d4d43;font-weight:600;margin:0 auto 28px;max-width:440px}
+  .contacto{background:#F1F8F3;border-radius:18px;padding:18px 20px;margin-bottom:8px}
+  .contacto small{display:block;font-size:13px;color:var(--gris);font-weight:700;margin-bottom:6px}
+  .contacto a{color:var(--verde);font-weight:800;font-size:18px;text-decoration:none;word-break:break-all}
+  .contacto a:hover{text-decoration:underline}
+  .gracias{margin-top:24px;font-size:14px;color:var(--gris);font-weight:700}
+  .gracias b{color:var(--verde)}
+  @media (max-width:420px){main{padding:36px 20px 28px}.nombre{font-size:36px}.marca svg{width:56px;height:56px}.lema{font-size:9px;letter-spacing:1.8px}}
+</style>
+</head>
+<body>
+  <div class="patas" aria-hidden="true">
+    <svg viewBox="0 0 200 200" style="width:150px;top:6%;left:5%;transform:rotate(-18deg)"><use href="#pata"/></svg>
+    <svg viewBox="0 0 200 200" style="width:110px;top:14%;right:8%;transform:rotate(14deg)"><use href="#pata"/></svg>
+    <svg viewBox="0 0 200 200" style="width:130px;bottom:8%;left:10%;transform:rotate(22deg)"><use href="#pata"/></svg>
+    <svg viewBox="0 0 200 200" style="width:170px;bottom:5%;right:5%;transform:rotate(-12deg)"><use href="#pata"/></svg>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><g id="pata">
+      <ellipse cx="100" cy="122" rx="33" ry="27"/><ellipse cx="48" cy="88" rx="17" ry="14"/>
+      <ellipse cx="77" cy="68" rx="17" ry="14"/><ellipse cx="114" cy="68" rx="17" ry="14"/>
+      <ellipse cx="148" cy="88" rx="17" ry="14"/>
+    </g></defs>
+  </svg>
+
+  <main>
+    <div class="marca">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Logo Faunax">
+        <rect width="200" height="200" rx="46" fill="#2D7A4F"/>
+        <g fill="#7DE6A4"><ellipse cx="100" cy="122" rx="33" ry="27"/><ellipse cx="48" cy="88" rx="17" ry="14"/><ellipse cx="77" cy="68" rx="17" ry="14"/><ellipse cx="114" cy="68" rx="17" ry="14"/><ellipse cx="148" cy="88" rx="17" ry="14"/></g>
+      </svg>
+      <div>
+        <div class="nombre">Fau<span>nax</span></div>
+        <div class="lema">Tu tienda para mascotas · Chile</div>
+      </div>
+    </div>
+
+    <div class="chip">Tienda en pausa</div>
+    <h1>Volvemos pronto</h1>
+    <p class="sub">Estamos preparando algo mejor para ti y tu peludo. Por ahora la tienda no está recibiendo pedidos.</p>
+
+    <div class="contacto">
+      <small>¿Tienes alguna consulta?</small>
+      <a href="mailto:contactofaunax@gmail.com">contactofaunax@gmail.com</a>
+    </div>
+
+    <p class="gracias">Gracias por tu paciencia 🐾 <b>Equipo Faunax</b></p>
+  </main>
+</body>
+</html>
